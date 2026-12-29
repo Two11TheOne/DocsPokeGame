@@ -81,10 +81,10 @@ $('form').addEventListener('submit', async e => {
     $('out').hidden = false;
     try {
       await navigator.clipboard.writeText(text);
-      $('status').textContent = 'Copied. Send it to Andrew.';
+      $('status').textContent = 'Copied. Send it to Doc/Two11.';
     } catch {
       $('out').select();
-      $('status').textContent = 'Copy the text below and send it to Andrew.';
+      $('status').textContent = 'Copy the text below and send it to Doc/Two11.';
     }
   } catch (err) {
     $('status').textContent = err.message;
